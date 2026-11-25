@@ -118,7 +118,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ai21 Labs Agentic Access](https://apis.io/agentic-access/ai21-labs/ai21-labs-agentic-access/)
+- [AI21 Labs Agentic Access](https://apis.io/agentic-access/ai21-labs/ai21-labs-agentic-access/)
 
 #### Collections (4)
 
@@ -128,6 +128,14 @@ Postman and Open Collection request collections.
 - [AI21 Studio Chat API](https://apis.io/collections/ai21-labs/open-ai21-labs-chat-api/)
 - [AI21 Studio Chat Library API](https://apis.io/collections/ai21-labs/open-ai21-labs-library-api/)
 - [AI21 Studio Chat Maestro API](https://apis.io/collections/ai21-labs/open-ai21-labs-maestro-api/)
+
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [AI21 Labs Chat Completions Api Phrasing Overlay](https://apis.io/overlays/ai21-labs/ai21-labs-chat-completions-api-phrasing-overlay/)
+- [AI21 Labs Library Api Phrasing Overlay](https://apis.io/overlays/ai21-labs/ai21-labs-library-api-phrasing-overlay/)
+- [AI21 Labs Maestro Api Phrasing Overlay](https://apis.io/overlays/ai21-labs/ai21-labs-maestro-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -139,26 +147,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ai21 Labs Authentication](https://apis.io/security/ai21-labs/ai21-labs-authentication/)
-- [Ai21 Labs Domain Security](https://apis.io/security/ai21-labs/ai21-labs-domain-security/)
+- [AI21 Labs Authentication](https://apis.io/security/ai21-labs/ai21-labs-authentication/)
+- [AI21 Labs Domain Security](https://apis.io/security/ai21-labs/ai21-labs-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ai21 Labs Plans Pricing](https://apis.io/plans/ai21-labs/ai21-labs-plans-pricing/)
+- [AI21 Labs Plans Pricing](https://apis.io/plans/ai21-labs/ai21-labs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ai21 Labs Rate Limits](https://apis.io/rate-limits/ai21-labs/ai21-labs-rate-limits/)
+- [AI21 Labs Rate Limits](https://apis.io/rate-limits/ai21-labs/ai21-labs-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ai21 Labs Finops](https://apis.io/finops/ai21-labs/ai21-labs-finops/)
+- [AI21 Labs Finops](https://apis.io/finops/ai21-labs/ai21-labs-finops/)
 
 ## Where to find this API
 
@@ -174,18 +182,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 39.7** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 55.7 |
 | Contract governance | 11.4 |
-| Operational transparency | 23.7 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 42.1 |
+| Access clarity | 46.8 |
 
-**Agent readiness 29.1** — agent-ready
+**Agent readiness 31.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -210,8 +218,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai21-labs/](https://apis.io/providers/ai21-labs/).
 
