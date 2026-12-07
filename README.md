@@ -72,7 +72,7 @@ AI21 Labs is an enterprise foundation-model company best known for the Jamba fam
 
 Everything profiled for AI21 Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ai21-labs/](https://apis.io/providers/ai21-labs/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (22)
 
 - [AI21 Jamba Chat Completions API](https://apis.io/apis/ai21-labs/chat-completions/) — Conversational completions endpoint backed by the Jamba family of hybrid Mamba/Transformer models (Jamba 1.5 Mini, Jamba 1.5 Large, Jamba 1.6). Accepts a…
 - [AI21 Maestro API](https://apis.io/apis/ai21-labs/maestro/) — Dynamic planning system that, at inference time, determines the optimal sequence of actions to solve a task. Exposes run creation and retrieval endpoints,…
@@ -84,7 +84,18 @@ Everything profiled for AI21 Labs is published on APIs.io rather than in this re
 - [AI21 Jamba on Hugging Face](https://apis.io/apis/ai21-labs/huggingface/) — Open-weight releases of the Jamba family on Hugging Face for self-hosted inference via vLLM, Transformers, and other runtimes.
 - [AI21 Labs Library API](https://apis.io/apis/ai21-labs/ai21-labs-library-api/) — The Library API from AI21 Labs — 1 operation(s) for library.
 - [AI21 Labs Maestro API](https://apis.io/apis/ai21-labs/ai21-labs-maestro-api/) — The Maestro API from AI21 Labs — 2 operation(s) for maestro.
-- [AI21 Labs Chat Completions API](https://apis.io/apis/ai21-labs/ai21-labs-chat-completions-api/) — The Chat Completions API from AI21 Labs — 1 operation(s) for chat completions.
+- [AI21 Labs Gateway API](https://apis.io/apis/ai21-labs/ai21-labs-gateway-api/) — The Gateway API from AI21 Labs, for gateway.
+- [AI21 Labs Harness API](https://apis.io/apis/ai21-labs/ai21-labs-harness-api/) — The Harness API from AI21 Labs, for harness.
+- [AI21 Labs Jamba Complete API](https://apis.io/apis/ai21-labs/ai21-labs-jamba-complete-api/) — The Jamba Complete API from AI21 Labs, for jamba complete.
+- [AI21 Labs Library management API](https://apis.io/apis/ai21-labs/ai21-labs-library-management-api/) — The Library management API from AI21 Labs, for library management.
+- [AI21 Labs RAG Engine API](https://apis.io/apis/ai21-labs/ai21-labs-rag-engine-api/) — The RAG Engine API from AI21 Labs, for rag engine.
+- [AI21 Labs Secrets API](https://apis.io/apis/ai21-labs/ai21-labs-secrets-api/) — The Secrets API from AI21 Labs, for secrets.
+- [AI21 Labs Solutions API](https://apis.io/apis/ai21-labs/ai21-labs-solutions-api/) — The Solutions API from AI21 Labs, for solutions.
+- [AI21 Labs Solutions Preview API](https://apis.io/apis/ai21-labs/ai21-labs-solutions-preview-api/) — The Solutions Preview API from AI21 Labs, for solutions preview.
+- [AI21 Labs Studio API](https://apis.io/apis/ai21-labs/ai21-labs-studio-api/) — The Studio API from AI21 Labs, for studio.
+- [AI21 Labs Tokenwise API](https://apis.io/apis/ai21-labs/ai21-labs-tokenwise-api/) — The Tokenwise API from AI21 Labs, for tokenwise.
+- [AI21 Labs Website Connector API](https://apis.io/apis/ai21-labs/ai21-labs-website-connector-api/) — The Website Connector API from AI21 Labs, for website connector.
+- [AI21 Labs Chat Completions API](https://apis.io/apis/ai21-labs/ai21-labs-chat-completions-api/) — The Chat Completions API from AI21 Labs, for chat completions.
 
 ### Published properties
 
@@ -102,12 +113,6 @@ Individual events and webhooks the provider emits.
 
 - [chat/completions](https://apis.io/channels/ai21-labs/chat-completions/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/ai21-labs/](https://apis.io/graphqls/ai21-labs/ai21-labs-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -119,6 +124,12 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [AI21 Labs Agentic Access](https://apis.io/agentic-access/ai21-labs/ai21-labs-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ai21 Labs Context](https://apis.io/jsonld/ai21-labs/ai21-labs-context/)
 
 #### Collections (4)
 
@@ -137,11 +148,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [AI21 Labs Library Api Phrasing Overlay](https://apis.io/overlays/ai21-labs/ai21-labs-library-api-phrasing-overlay/)
 - [AI21 Labs Maestro Api Phrasing Overlay](https://apis.io/overlays/ai21-labs/ai21-labs-maestro-api-phrasing-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [AI21 Labs — asyncapi rules](https://apis.io/rules/ai21-labs/ai21-labs-asyncapi-spectral-rules/)
+- [AI21 Labs API Rules](https://apis.io/rules/ai21-labs/ai21-labs-rules/)
 
 #### Security (2)
 
@@ -174,26 +186,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ai21.com/)
 - [Documentation](https://docs.ai21.com/)
+- [Getting started](https://docs.ai21.com/docs/maestro-rag-quickstart)
 - [API reference](https://docs.ai21.com/reference)
 - [Pricing](https://www.ai21.com/pricing/)
 - [Changelog](https://docs.ai21.com/changelog)
 - [Blog](https://www.ai21.com/blog/)
+- [Security](https://www.ai21.com/security/vdp/)
+- [Trust centre](https://trust.ai21.com)
+- [Terms of service](https://www.ai21.com/terms-policies/terms-of-use/)
+- [Privacy policy](https://www.ai21.com/terms-policies/privacy-policy/)
 - [GitHub](https://github.com/AI21Labs)
+- [Status](https://status.ai21.com/)
 
 ## API Evangelist rating
 
-**Kin Score 39.7** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 39.7** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 55.7 |
 | Contract governance | 11.4 |
-| Operational transparency | 23.8 |
+| Operational transparency | 23.7 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 46.8 |
+| Access clarity | 42.1 |
 
-**Agent readiness 31.8** — agent-ready
+**Agent readiness 29.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -218,12 +236,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | full |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 5.5** — AI & Biometrics
+**Regulatory alignment 10.9** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai21-labs/](https://apis.io/providers/ai21-labs/).
 
