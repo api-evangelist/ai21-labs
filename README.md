@@ -95,7 +95,7 @@ Everything profiled for AI21 Labs is published on APIs.io rather than in this re
 - [AI21 Labs Studio API](https://apis.io/apis/ai21-labs/ai21-labs-studio-api/) — The Studio API from AI21 Labs, for studio.
 - [AI21 Labs Tokenwise API](https://apis.io/apis/ai21-labs/ai21-labs-tokenwise-api/) — The Tokenwise API from AI21 Labs, for tokenwise.
 - [AI21 Labs Website Connector API](https://apis.io/apis/ai21-labs/ai21-labs-website-connector-api/) — The Website Connector API from AI21 Labs, for website connector.
-- [AI21 Labs Chat Completions API](https://apis.io/apis/ai21-labs/ai21-labs-chat-completions-api/) — The Chat Completions API from AI21 Labs, for chat completions.
+- [AI21 Labs Chat Completions API](https://apis.io/apis/ai21-labs/ai21-labs-chat-completions-api/) — The Chat Completions API from AI21 Labs — 1 operation(s) for chat completions.
 
 ### Published properties
 
@@ -124,6 +124,36 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [AI21 Labs Agentic Access](https://apis.io/agentic-access/ai21-labs/ai21-labs-agentic-access/)
+
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [AgentOptimization](https://apis.io/schemas/ai21-labs/ai21-labs-agent-optimization/)
+- [AgentOut](https://apis.io/schemas/ai21-labs/ai21-labs-agent-out/)
+- [Assistant](https://apis.io/schemas/ai21-labs/ai21-labs-assistant/)
+- [Body_v1_library_upload](https://apis.io/schemas/ai21-labs/ai21-labs-body-v1-library-upload/)
+- [ChatCompletion](https://apis.io/schemas/ai21-labs/ai21-labs-chat-completion/)
+- [ChatCompletionVllmStreamingMessage](https://apis.io/schemas/ai21-labs/ai21-labs-chat-completion-vllm-streaming-message/)
+- [ChatRequest](https://apis.io/schemas/ai21-labs/ai21-labs-chat-request/)
+- [ConfigProfileOut](https://apis.io/schemas/ai21-labs/ai21-labs-config-profile-out/)
+- [CreateAssistantRequest](https://apis.io/schemas/ai21-labs/ai21-labs-create-assistant-request/)
+- [CreateMaestroRunsPayload](https://apis.io/schemas/ai21-labs/ai21-labs-create-maestro-runs-payload/)
+- [CreateSecretPayload](https://apis.io/schemas/ai21-labs/ai21-labs-create-secret-payload/)
+- [FileResponse](https://apis.io/schemas/ai21-labs/ai21-labs-file-response/)
+- [FilesUpdateRequest](https://apis.io/schemas/ai21-labs/ai21-labs-files-update-request/)
+- [GenerateAssistantResponse](https://apis.io/schemas/ai21-labs/ai21-labs-generate-assistant-response/)
+- [IngestionBatchStatusResponse](https://apis.io/schemas/ai21-labs/ai21-labs-ingestion-batch-status-response/)
+- [InsightFeedbackIn](https://apis.io/schemas/ai21-labs/ai21-labs-insight-feedback-in/)
+- [InsightOut](https://apis.io/schemas/ai21-labs/ai21-labs-insight-out/)
+- [MCPStorageResponse](https://apis.io/schemas/ai21-labs/ai21-labs-mcpstorage-response/)
+- [ModifyAssistantRequest](https://apis.io/schemas/ai21-labs/ai21-labs-modify-assistant-request/)
+- [ProviderKeyOut](https://apis.io/schemas/ai21-labs/ai21-labs-provider-key-out/)
+- [UpdateSecretPayload](https://apis.io/schemas/ai21-labs/ai21-labs-update-secret-payload/)
+- [WebsiteConnectorCreateConfigPayload](https://apis.io/schemas/ai21-labs/ai21-labs-website-connector-create-config-payload/)
+- [WebsiteConnectorIngestUrlPayload](https://apis.io/schemas/ai21-labs/ai21-labs-website-connector-ingest-url-payload/)
+- [WebsiteConnectorIngestWebsitePayload](https://apis.io/schemas/ai21-labs/ai21-labs-website-connector-ingest-website-payload/)
+- [WebsiteConnectorRetryIngestWebsitePayload](https://apis.io/schemas/ai21-labs/ai21-labs-website-connector-retry-ingest-website-payload/)
 
 #### JSON-LD (1)
 
